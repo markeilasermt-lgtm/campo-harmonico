@@ -1,0 +1,6 @@
+{
+  "name": "Acorde & Escala",
+  "description": "Guia interativo para contrabaixo de 5 cordas (B-E-A-D-G) com estudo do campo harmônico maior, escala pentatônica maior, groove ao vivo e prática no braço.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
